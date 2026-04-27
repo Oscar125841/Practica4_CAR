@@ -1,0 +1,5 @@
+/home/oscar-anton/Escritorio/proyecto/build/CMakeFiles/edit_cache.dir
+/home/oscar-anton/Escritorio/proyecto/build/CMakeFiles/rebuild_cache.dir
+/home/oscar-anton/Escritorio/proyecto/build/src/CMakeFiles/detect.dir
+/home/oscar-anton/Escritorio/proyecto/build/src/CMakeFiles/edit_cache.dir
+/home/oscar-anton/Escritorio/proyecto/build/src/CMakeFiles/rebuild_cache.dir
